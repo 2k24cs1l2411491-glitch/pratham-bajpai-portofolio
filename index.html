@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pratham Bajpai | AI/ML Engineer &amp; Generative AI Developer</title>
+<meta name="description" content="Portfolio of Pratham Bajpai, a B.Tech Computer Science student building AI agents and Generative AI applications with Python, FastAPI, LangGraph and Gemini.">
+<meta name="theme-color" content="#070b1a">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Pratham Bajpai | AI/ML Engineer & Generative AI Developer">
+<meta property="og:description" content="Building intelligent systems that solve real problems. AI agents, LLM apps and backend development.">
+<meta name="twitter:card" content="summary">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=IBM+Plex+Sans:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav" id="nav">
+  <a class="logo" href="#top" aria-label="Home"><span class="mark" aria-hidden="true"></span><span data-site="name"></span></a>
+  <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="links">Menu</button>
+  <nav id="links" class="links" aria-label="Primary">
+    <a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#journey">Journey</a><a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main id="main">
+<section class="hero" id="top">
+  <canvas id="net" aria-hidden="true"></canvas>
+  <div class="wrap hero-in">
+    <p class="role" data-site="role"></p>
+    <h1>Building intelligent systems that solve real problems.</h1>
+    <p class="lead">I'm a computer science student who builds practical AI-powered applications: agents that plan and run workflows, and chat tools built on large language models.</p>
+    <div class="cta">
+      <a class="btn primary" href="#projects">Explore My Projects</a>
+      <a class="btn ghost" id="resumeBtn" href="#" download hidden>Download Resume</a>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="about"><div class="wrap narrow">
+  <h2>About me</h2>
+  <p>I started with computer science fundamentals in Java and Python, then moved into backend development and data structures. That foundation led me to Generative AI, where I now build applications that put language models to practical use.</p>
+  <p>I'm currently studying B.Tech in Computer Science and Engineering at AKTU. I learn by building: each project teaches me something new about prompts, agents, APIs and how to connect them into something that works. I keep improving my problem-solving alongside, and I'm looking for an AI/ML or Generative AI internship where I can build real systems with a team.</p>
+</div></section>
+
+<section class="sec alt" id="skills"><div class="wrap">
+  <h2>Skills</h2>
+  <div class="skill-grid" id="skillGrid"></div>
+</div></section>
+
+<section class="sec" id="projects"><div class="wrap">
+  <h2>Featured projects</h2>
+
+  <article class="feature" id="nova">
+    <div class="feature-head">
+      <div>
+        <h3>Nova AI Personal Assistant</h3>
+        <p>An AI-powered personal assistant designed to analyze tasks, create plans, execute workflows, manage tasks, and generate reports.</p>
+      </div>
+      <span class="tag wip">In Progress</span>
+    </div>
+    <ul class="badges" aria-label="Technologies"><li>Python</li><li>FastAPI</li><li>Gemini API</li><li>LangGraph</li><li>MongoDB</li><li>ReportLab</li></ul>
+    <div class="case">
+      <h4>Case study</h4>
+      <div class="case-grid">
+        <div><h5>Problem</h5><p>Planning work, tracking tasks and writing status reports are separate chores that eat time. Most tools handle one of them and leave the rest to you.</p></div>
+        <div><h5>Solution</h5><p>One assistant that reads a request, breaks it into a plan, runs the steps, keeps tasks in a database, and produces a report at the end.</p></div>
+        <div><h5>Contributions</h5><p>Backend API with FastAPI, agent workflow design with LangGraph, Gemini integration, MongoDB task storage and PDF report generation with ReportLab.</p></div>
+      </div>
+      <h5 class="arch-title">Architecture</h5>
+      <ol class="arch" aria-label="Architecture flow">
+        <li><b>Request</b><span>User task via REST API</span></li>
+        <li><b>FastAPI</b><span>Validation and routing</span></li>
+        <li><b>LangGraph agent</b><span>Analyze, plan, execute with Gemini</span></li>
+        <li><b>MongoDB</b><span>Tasks and workflow state</span></li>
+        <li><b>ReportLab</b><span>PDF report output</span></li>
+      </ol>
+    </div>
+    <div class="actions" data-links="nova"></div>
+  </article>
+
+  <div class="two">
+    <article class="card" id="chatbot">
+      <h3>Generative AI Chatbot</h3>
+      <p>A conversational AI application built using an LLM API, with a focus on understanding how language models process prompts and generate responses.</p>
+      <ul class="badges"><li>Python</li><li>LangChain</li><li>Gemini API</li></ul>
+      <div class="actions" data-links="chatbot"></div>
+    </article>
+    <article class="card" id="micro">
+      <div class="feature-head"><h3>Micro-Facial Expression Recognition</h3><span class="tag wip">Academic</span></div>
+      <p><b>Overview:</b> An academic project exploring the detection and classification of brief facial movements using computer vision and machine learning.</p>
+      <ul class="badges"><li>Computer vision</li><li>Machine learning</li></ul>
+      <div class="actions" data-links="micro"></div>
+    </article>
+  </div>
+</div></section>
+
+<section class="sec alt" id="journey"><div class="wrap narrow">
+  <h2>Education and learning journey</h2>
+  <div class="edu"><b>B.Tech, Computer Science and Engineering</b><span>Dr. A.P.J. Abdul Kalam Technical University (AKTU)</span></div>
+  <ol class="timeline">
+    <li><b>Programming fundamentals</b><span>Java and Python, plus SQL for data.</span></li>
+    <li><b>Data structures and algorithms</b><span>Building problem-solving habits through regular practice.</span></li>
+    <li><b>Backend development</b><span>REST APIs with FastAPI, authentication, and MongoDB.</span></li>
+    <li><b>Generative AI</b><span>LLM fundamentals, prompt engineering, LangChain, LangGraph and AI agents.</span></li>
+  </ol>
+</div></section>
+
+<section class="sec" id="contact"><div class="wrap contact">
+  <div>
+    <h2>Have an interesting AI idea or opportunity? Let's build something meaningful.</h2>
+    <ul class="social" id="social"></ul>
+  </div>
+  <form id="form" novalidate>
+    <label for="f-name">Name</label>
+    <input id="f-name" name="name" autocomplete="name" required maxlength="100">
+    <p class="err" id="e-name" role="alert"></p>
+    <label for="f-email">Email</label>
+    <input id="f-email" name="email" type="email" autocomplete="email" required maxlength="200">
+    <p class="err" id="e-email" role="alert"></p>
+    <label for="f-msg">Message</label>
+    <textarea id="f-msg" name="message" rows="5" required maxlength="3000"></textarea>
+    <p class="err" id="e-message" role="alert"></p>
+    <input class="hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+    <button class="btn primary" id="send" type="submit">Send message</button>
+    <p id="status" class="status" role="status" aria-live="polite"></p>
+  </form>
+</div></section>
+</main>
+<footer class="foot"><div class="wrap"><span>&copy; <span id="yr"></span> <span data-site="name"></span></span></div></footer>
+<script src="config.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
